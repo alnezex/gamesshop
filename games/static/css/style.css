@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins' sans-serif;
+}
+
+body {
+    background-color: #141313;
+    color: aliceblue;
+    font-family: 'Poppins' sans-serif;
+    font-weight: 400;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-top: 10px;
+    font-size: 60px;
+}
+
+.container {
+    margin: 0 auto;
+    width: 1300px;
+    text-align: center;
+}
+
+.card {
+    width: 30%;
+    display: inline-block;
+    vertical-align: top;
+    margin: 20px;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 10px;
+    height: 600px;
+    color: white;
+    text-decoration: none;
+}
+
+.card_title {
+    margin-bottom: 10px;
+}
+
+.card_img {
+    width: 100%;
+    height: 400px;
+    margin-bottom: 10px;
+
+}
+
+.card_desc {
+    word-wrap: break-word;
+    text-align: left;
+}
+
+.card_price {
+    margin-top: 15px;
+    font-size: 23px;
+    font-weight: 600;
+
+}
+
+.detail_title {
+    text-align: left;
+}
+
+.detail_container {
+    margin: 0 auto;
+    width: 1200px;
+}
+
+.detail_left {
+    display: inline-block;
+    width: 49%;
+}
+
+.card_img {
+    border-radius: 20px;
+}
+
+.detail_right {
+    display: inline-block;
+    width: 49%;
+    vertical-align: top;
+    padding: 20px;
+
+}
+
+.detail_desc {
+    margin-bottom: 20px;
+}
+
+.detail_list {
+    list-style-type: none;
+    margin-bottom: 40px;
+
+}
+
+.detail_buy_btn {
+    border: 2px solid white;
+    background-color: aliceblue;
+    color: black;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 24px;
+    padding: 20px 50px;
+    border-radius: 30px;
+    display: inline-block;
+
+}
+
+.password_change_desc,
+.login_desc,
+.signup_desc {
+    text-align: center;
+    font-size: 23px;
+    font-weight: 600;
+
+}
+
+.password_change_form,
+.login_form,
+.signup_form {
+    border: 2px solid white;
+    width: 25%;
+    margin: 20px auto;
+    padding: 15px 40px;
+    border-radius: 20px;
+
+}
+
+.password_change_form label,
+.login_form label,
+.signup_form label {
+    display: block;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.password_change_form input,
+.login_form input,
+.signup_form input {
+    width: 100%;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.password_change_btn,
+.login_btn,
+.signup_btn {
+    margin-top: 20px;
+    padding: 20px 40px;
+}
+
+.password_change_form ul,
+.signup_form ul {
+    display: none;
+}
+
+.password_change_form .helptext,
+.signup_form .helptext {
+    display: none;
+}
+
+.navigation {
+    background: rgb(37, 36, 36);
+    padding: 0 10px;
+    height: 100px;
+
+
+}
+
+.navigation_link {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    line-height: 100px;
+    margin: 0px 15px;
+    transition: 1000ms;
+
+
+
+}
+
+.navigation_link:hover {
+    color: aquamarine;
+}
+
+.navigation_right {
+    float: right;
+}
+
+.navigation_title {
+    display: inline-block;
+    font-size: 38px;
+    line-height: 80px;
+    margin: 0;
+}

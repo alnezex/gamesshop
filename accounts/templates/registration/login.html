@@ -1,0 +1,15 @@
+{%extends 'base.html'%}
+{%block title%}Login{%endblock title%}
+{%block content%}
+<h1 class="login_title">Login</h1>
+<p class="login_desc">Use this form to log the site</p>
+<div class="login_form">
+    <form method="post">
+        {%csrf_token%}
+        {{form.as_p}}
+        <p><input type="submit" class="login_btn"></p>
+    </form>
+    <a href="{%url 'password_reset'%}">forgot a password?</a>
+</div>
+
+{%endblock content%}

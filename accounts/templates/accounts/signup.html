@@ -1,0 +1,14 @@
+{%extends 'base.html'%}
+{%block title%}Signup{%endblock title%}
+{%block content%}
+<h1 class="signup_title">Sign up</h1>
+<p class="signup_desc">Use this form to Sign up the site</p>
+<div class="signup_form">
+    <form method="post">
+        {%csrf_token%}
+        {{form.as_p}}
+        <p><input type="submit" class="signup_btn"></p>
+    </form>
+</div>
+
+{%endblock content%}

@@ -1,0 +1,30 @@
+{%extends 'base.html'%}
+{%load static%}
+{%block title%}{{game.title}}{%endblock title%}
+{%block content%}
+
+<div class="detail_container">
+    <h1 class="detail_title">{{game.title}}</h1>
+    <div class="detail_left">
+        {%if game.img%}
+        <img src="{{game.img.url}}" alt="" class="card_img">
+        {%else%}
+        <img src="{%static 'img/error.png'%}" alt="" class="card_img">
+        {%endif%}
+    </div>
+    <div class="detail_right">
+        <p class="detail_desc">{{game.desc}}</p>
+        <ul class="detail_list">
+            <li>Дата выхода: {{game.date_created}}</li>
+            <li>Последнее обновление: {{game.date_updated}}</li>
+            <li>Добавил(a): {{game.owner}}</li>
+        </ul>
+        <a href="" class="detail_buy_btn">Купить</a>
+
+
+    </div>
+
+
+</div>
+
+{%endblock content%}
